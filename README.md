@@ -4,4 +4,5 @@
 
 默认快捷键F8。 Default hotkey F8.
 
-<img width="362" height="135" alt="image" src="https://github.com/user-attachments/assets/d410cbfb-2b7e-4124-b8bf-923491fa3a9a" />
+<img width="426" height="154" alt="image" src="https://github.com/user-attachments/assets/3e1264af-ed05-43e8-baaa-aa2a47b20c7a" />
+
